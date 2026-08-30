@@ -1,0 +1,69 @@
+body {
+  font-family: Arial;
+  background: #e3f2fd;
+  margin: 0;
+  padding: 20px;
+}
+.bankhead {
+  background: #0d47a1;
+  color: #ffd700;
+  padding: 25px 30px;
+  margin-bottom: 30px;
+  text-align: center;
+  border-top: 8px solid #ffd700;
+  border-bottom: 8px solid #ffd700;
+}
+.bankhead h1 {
+  font-size: 32px;
+  margin: 0;
+}
+.bankhead p {
+  color: #90caf9;
+  font-size: 16px;
+  margin: 5px 0 0 0;
+}
+.bankbuttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+.bankbuttons button {
+  padding: 12px 30px;
+  background: #0d47a1;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+}
+.bankbuttons button:hover {
+  background: #ffd700;
+  color: #0d47a1;
+}
+.bankinfo {
+  text-align: center;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+.bankinfo img {
+  width: 250px;
+  height: 180px;
+}
+.bankinfo h3 {
+  color: #0d47a1;
+}
+.bankinfo p {
+  color: #64b5f6;
+}
+.bankline {
+  text-align: center;
+  color: #0d47a1;
+  padding: 20px;
+  margin-top: 30px;
+  border-top: 3px solid #64b5f6;
+  font-size: 18px;
+}
